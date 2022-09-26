@@ -6,4 +6,3 @@ All further classes - Camera, SkyBox, Unit, Block - were inherited from it. This
 
 During the visualization process we also used GLSL shader language, which is integrated into Qt framework. We wrote some vertex and segment shaders, and used the QOpenGLShaderProgram built-in class as the object that loads them into the program, which gave us safe compilation and linking with methods that call rendering materials and placing textures in video memory. 
 
-Translated with www.DeepL.com/Translator (free version)
